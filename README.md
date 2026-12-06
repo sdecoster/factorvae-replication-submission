@@ -14,6 +14,18 @@ a partial Table 1 replication and a FactorVAE-only Table 3 and Figure 6
 analogue. The paper's full baseline suite, held-out-stock model fits, and
 five-seed full FactorVAE sweep were outside the completed scope.
 
+### Why this scope
+
+The prior-only fit tests whether learning from a return-conditioned posterior
+helps a model that must forecast from price and volume history alone. GRU
+provides a matched sequence-model baseline on the same data and validation
+rule. SFM adds a recurrent baseline that models periodic signals. We focused
+on these comparisons and one portfolio rule to test whether better stock
+rankings translate into returns after costs. We used the broader available
+A-share universe for prediction and dated CSI 300 membership for trading,
+where we could reconstruct both constituent history and a benchmark. The
+available retrospective archives differ from the paper's original data.
+
 ## Results
 
 Training uses 2010–2017, validation uses 2018, and test uses 2019–2020
@@ -55,7 +67,8 @@ Use Python 3.11 or 3.12. From the repository root:
 
 ```sh
 python -m venv .venv
-# Activate .venv for your shell.
+# Activate with `source .venv/bin/activate` on macOS/Linux,
+# or `.\.venv\Scripts\Activate.ps1` in PowerShell.
 python -m pip install -r requirements.txt
 python -m pytest -q
 python scripts/reproduce.py verify
@@ -66,6 +79,10 @@ daily series in seconds. It requires only the Python standard library. The
 same entry point can rebuild the features, train, test, and backtest seed 42
 from scratch. Use a GPU for the full fit and allow several GB for data and
 feature files.
+
+For a quick model check without market data, run
+`python -m factorvae.smoke --device cpu`. Its synthetic batches exercise
+optimization and inference.
 
 ```sh
 python scripts/reproduce.py train --fetch --device auto --backtest
@@ -88,6 +105,8 @@ provenance](DATA.md) and the [training workflow](TRAINING.md).
 - The TDrisk sweep did not reproduce the paper's return or information-ratio
   gains. The paper omits its uncertainty penalty weight. Increasing the penalty
   hurt performance substantially on our split.
+- The trading rule targets 50 positions. Blocked sells can leave the
+  portfolio above target. The two TopK-Drop runs held up to 52 and 53 names.
 - Raw-return GRU roughly matched the paper's Rank IC, with a lower ICIR.
   Ranked targets increased both on the reused test period. An untouched period
   would provide a stronger check on generalization.
@@ -103,7 +122,8 @@ provenance](DATA.md) and the [training workflow](TRAINING.md).
 - `scripts/` contains the headline driver, data fetch/rebuild workflow,
   backtest and figure commands, and the original full-model seed utilities.
 - `reports/` contains daily aggregate metrics, results, and the portfolio figure.
-- `notebooks/` records the Colab experiments and historical trainer sources.
+- `notebooks/` preserves the historical Colab runs and trainer sources for
+  provenance. Use the standalone Python driver above to reproduce the results.
 - `tests/` exercises the models, daily pipeline, and seed handling.
 
 The submission integrates the [original team model

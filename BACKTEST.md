@@ -10,7 +10,7 @@ only; the paper's seven baseline portfolios are not backtested.
 | --- | --- |
 | Timing | score dated t trades at the close of t+1, earns close(t+1) to close(t+2): the training label |
 | Universe | stocks flagged `in_csi300` on the forecast day (dated membership) |
-| Rebalancing | Qlib TopK-Drop, k = 50, n = 5: sell at most 5 holdings that rank in the bottom 5 of holdings plus best candidates, buy that many top-ranked names with the freed cash split equally; surviving positions are not rebalanced |
+| Rebalancing | Qlib-style TopK-Drop, target k = 50 and up to n = 5 replacements. Rank holdings and top candidates together. Plan replacements before applying execution constraints. Blocked sells can leave more than 50 names. Surviving positions keep their share counts and their weights drift. |
 | Costs | Qlib benchmark-config settings: 5 bps buy, 15 bps sell, min 5 CNY, 100-share lots, 95% of cash deployed |
 | Tradability | no bar on the trade session: no trade; change >= +9.5% blocks buys, <= -9.5% blocks sells; blocked sells stay held |
 | Metrics | Qlib `risk_analysis` on daily excess = portfolio - CSI 300 - cost: AR = mean x 238, SR = mean / std x sqrt(238), MDD on the cumulative sum |
@@ -59,6 +59,12 @@ gross excess that costs consume. Most of seed 42's excess accrues March to July
   excess return; the paper reports a five-seed std of 0.004 for Rank IC.
 - A missing bar is treated as a suspension; vendor gaps make this slightly
   conservative. Partial fills are not modelled.
+- Seed 42 held more than 50 names on 77 of 487 days (maximum 52). Seed 0
+  did so on 89 days (maximum 53). The simulator plans buys from intended
+  sales, then processes execution constraints using available cash. The
+  50-name parameter is a target under this implementation.
+
+Reference implementation consulted: [Qlib portfolio signal strategies](https://github.com/microsoft/qlib/blob/main/qlib/contrib/strategy/signal_strategy.py).
 
 ## Run
 

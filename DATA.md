@@ -14,7 +14,7 @@ This package contains the cleaned daily price and volume panel and the sample in
 | `csi300.parquet` | Dated CSI 300 membership and a `bar_available` flag. Includes members without a usable quote. |
 | `sessions.parquet` | Complete exchange calendar for the export and the CSI 300 benchmark close. |
 | `coverage.json` | Counts by split and source archive checksums. |
-| `prepare.py` | Rebuilds the files from the pinned source archives. |
+| [`scripts/rebuild_market_data.py`](scripts/rebuild_market_data.py) | Rebuilds the files from the pinned source archives. |
 
 Each split file has one row per eligible forecast per instrument. For a row in a split file, join to the same instrument in `bars.parquet` and take bar sessions from the row's `window_start_id` through its `session_id`, inclusive. Sort or group the split rows by `session_id` when batching the cross-section. When building rolling features, reindex by `sessions.session_id` first so an unavailable bar stays a gap even before the 20-day window. Feature fitting uses training data only.
 
@@ -35,5 +35,5 @@ The stock bars use the [pinned Qlib community release](https://github.com/chendi
 To rebuild with Python 3.11 or later, install NumPy and PyArrow and pass the two downloaded archives to the script. Choose an empty output directory. Use a fetch script or source links for repository distribution.
 
 ```text
-python prepare.py --stocks /path/to/qlib_bin.tar.gz --index /path/to/qlib_data_cn_1d_v3.zip --output /path/to/output
+python scripts/rebuild_market_data.py --stocks /path/to/qlib_bin.tar.gz --index /path/to/qlib_data_cn_1d_v3.zip --output /path/to/output
 ```

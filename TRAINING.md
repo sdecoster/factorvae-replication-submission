@@ -111,6 +111,7 @@ The [comparison report](reports/comparisons/README.md) records all completed
 seeds and links to their metrics and audits. The
 [Colab experiment notebook](notebooks/colab_experiments.ipynb) preserves the
 exact rank-target transform, paired leakage audit, and SFM training workflow.
+The SFM recurrence was checked against [Qlib's SFM implementation](https://github.com/microsoft/qlib/blob/main/qlib/contrib/model/pytorch_sfm.py).
 The notebooks use the private handoff archive and the original
 `factorvae-comparisons.zip` code bundle. The historical trainer sources under
 `notebooks/historical/` preserve the two earlier variants for source-hash
