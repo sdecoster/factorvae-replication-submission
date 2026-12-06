@@ -1,0 +1,24 @@
+{
+  "gru": {
+    "rank_ic": 0.015876188321877416,
+    "rank_icir": 0.2116698341963948,
+    "scored_days": 487,
+    "predicted_rows": 1799147,
+    "manifest_sha256": "2e3178db8bd51dcfe0fb5b0b735beca13a4f15cdae9cbd2e18b8fe5359a8abbd",
+    "train_seconds": 284.0532352924347,
+    "epochs": 13,
+    "best_epoch": 8,
+    "validation_rank_ic": 0.01999344237350081
+  },
+  "prior": {
+    "rank_ic": 0.04977580925687988,
+    "rank_icir": 0.4634496334315191,
+    "scored_days": 487,
+    "predicted_rows": 1799147,
+    "manifest_sha256": "2e3178db8bd51dcfe0fb5b0b735beca13a4f15cdae9cbd2e18b8fe5359a8abbd",
+    "train_seconds": 487.0114722251892,
+    "epochs": 13,
+    "best_epoch": 8,
+    "validation_rank_ic": 0.05963808462324506
+  }
+}

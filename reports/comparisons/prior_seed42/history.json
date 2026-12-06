@@ -1,0 +1,171 @@
+[
+  {
+    "epoch": 1,
+    "loss": -1.7280613406318592,
+    "nll": -1.7280613406318592,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.02020363849753247,
+      "rank_icir": 0.2992027608095526,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 38.20906090736389
+  },
+  {
+    "epoch": 2,
+    "loss": -1.8629159832167166,
+    "nll": -1.8629159832167166,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.017890650740254803,
+      "rank_icir": 0.19615818565708895,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 75.60639953613281
+  },
+  {
+    "epoch": 3,
+    "loss": -1.9134761169488061,
+    "nll": -1.9134761169488061,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.0332470081627117,
+      "rank_icir": 0.24744573430046962,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 114.7637848854065
+  },
+  {
+    "epoch": 4,
+    "loss": -1.9006331009741386,
+    "nll": -1.9006331009741386,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.04075149135537902,
+      "rank_icir": 0.4110650429817264,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 151.96621227264404
+  },
+  {
+    "epoch": 5,
+    "loss": -1.9279617872127512,
+    "nll": -1.9279617872127512,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.03920910031895626,
+      "rank_icir": 0.33549775690976796,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 189.87465715408325
+  },
+  {
+    "epoch": 6,
+    "loss": -1.9609908986343376,
+    "nll": -1.9609908986343376,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.014556881969281487,
+      "rank_icir": 0.10893106305657031,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 227.2624671459198
+  },
+  {
+    "epoch": 7,
+    "loss": -1.9766561047655524,
+    "nll": -1.9766561047655524,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.05295804663084904,
+      "rank_icir": 0.5574166978002847,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 264.0769362449646
+  },
+  {
+    "epoch": 8,
+    "loss": -1.9846876440373136,
+    "nll": -1.9846876440373136,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.05963808462324506,
+      "rank_icir": 0.5922333173719505,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 301.6606526374817
+  },
+  {
+    "epoch": 9,
+    "loss": -1.999506828392545,
+    "nll": -1.999506828392545,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": -0.015094061331667732,
+      "rank_icir": -0.09785826954018044,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 338.1923816204071
+  },
+  {
+    "epoch": 10,
+    "loss": -1.9893122445094187,
+    "nll": -1.9893122445094187,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.00832095755341734,
+      "rank_icir": 0.04679892403682117,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 375.89134311676025
+  },
+  {
+    "epoch": 11,
+    "loss": -2.0229438497683936,
+    "nll": -2.0229438497683936,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": 0.010702557846950672,
+      "rank_icir": 0.09201348635541669,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 412.33746457099915
+  },
+  {
+    "epoch": 12,
+    "loss": -2.0084610607805464,
+    "nll": -2.0084610607805464,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": -0.0008083377448764942,
+      "rank_icir": -0.005219156677852684,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 449.9748227596283
+  },
+  {
+    "epoch": 13,
+    "loss": -2.0263517640358897,
+    "nll": -2.0263517640358897,
+    "kl": 0.0,
+    "validation": {
+      "rank_ic": -0.002192058355628305,
+      "rank_icir": -0.013869268466104681,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 487.0114722251892
+  }
+]

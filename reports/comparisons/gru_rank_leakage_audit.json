@@ -1,0 +1,10 @@
+{
+  "source_hashes_verified": true,
+  "only_training_rank_transform": true,
+  "validation_selected_best_epoch": 19,
+  "test_rows": 1796917,
+  "test_days": 487,
+  "replayed_days_with_erased_test_returns": 4,
+  "rank_ic": 0.06664776166763366,
+  "permuted_target_rank_ic": -0.0009566353040715921
+}

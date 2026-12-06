@@ -1,0 +1,109 @@
+{
+  "signal": "random",
+  "predictions": null,
+  "data": {
+    "test_rows_csi300": 144470,
+    "forecast_days": 487,
+    "first_forecast_date": "2019-01-02",
+    "last_forecast_date": "2020-12-31"
+  },
+  "paper_table3": {
+    "FactorVAE": {
+      "annualized_return": 0.1532,
+      "information_ratio": 1.92,
+      "max_drawdown": -0.0447
+    },
+    "FactorVAE(TDrisk)": {
+      "annualized_return": 0.1632,
+      "information_ratio": 2.09,
+      "max_drawdown": -0.045
+    },
+    "CA": {
+      "annualized_return": 0.0362,
+      "information_ratio": 0.47,
+      "max_drawdown": -0.07
+    },
+    "Linear": {
+      "annualized_return": 0.0001,
+      "information_ratio": 0.02,
+      "max_drawdown": -0.0802
+    }
+  },
+  "variants": {
+    "TopK-Drop (random)": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 0.0
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": -0.00027374521458934525,
+          "std": 0.0042035596827991175,
+          "annualized_return": -0.06515136107226417,
+          "information_ratio": -1.0046569581096476,
+          "max_drawdown": -0.18004326599045828,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": -7.736277344714088e-05,
+          "std": 0.004206002517363447,
+          "annualized_return": -0.01841234008041953,
+          "information_ratio": -0.28375987294744126,
+          "max_drawdown": -0.10633573331041846,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0010367927581448593,
+          "std": 0.014106229430509376,
+          "annualized_return": 0.2467566764384765,
+          "information_ratio": 1.1338862540604613,
+          "max_drawdown": -0.19316339103037453,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379727342045,
+          "std": 0.013455497397310872,
+          "annualized_return": 0.31190803751074064,
+          "information_ratio": 1.5025825159069677,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.5779517866677986,
+          "cagr": 0.26620595833095795,
+          "annual_vol": 0.2239294500596886,
+          "sharpe": 1.1667593297034506,
+          "sortino": 1.5441122924331558,
+          "max_drawdown": -0.18052499049605808,
+          "calmar": 1.474621090406709,
+          "win_rate": 0.5359342915811088,
+          "avg_daily_turnover": 0.09864077072579738
+        },
+        "benchmark": {
+          "total_return": 0.8107202971849603,
+          "cagr": 0.3596470064446242,
+          "annual_vol": 0.21359939927976856,
+          "sharpe": 1.5461446532274974,
+          "sortino": 2.0497016530493104,
+          "max_drawdown": -0.160794709131451,
+          "calmar": 2.2366843311405837,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.03901437371663,
+      "total_cost": 0.09563824883625353
+    }
+  }
+}

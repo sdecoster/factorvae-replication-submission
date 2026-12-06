@@ -1,0 +1,21 @@
+{
+  "seed": 0,
+  "test_days": 487,
+  "epochs": 24,
+  "best_epoch": 19,
+  "dispersion_tail_days": 97,
+  "raw_targets": {
+    "rank_ic": 0.04072404411554343,
+    "rank_icir": 0.3049876738801446,
+    "daily_ic_sd": 0.13352685240501666,
+    "low_dispersion_rank_ic": -0.0014613449774725801,
+    "high_dispersion_rank_ic": 0.0803684535796998
+  },
+  "rank_targets": {
+    "rank_ic": 0.06664776166763366,
+    "rank_icir": 0.7581369003261311,
+    "daily_ic_sd": 0.0879099297751679,
+    "low_dispersion_rank_ic": 0.041354873217639324,
+    "high_dispersion_rank_ic": 0.07514687238705077
+  }
+}

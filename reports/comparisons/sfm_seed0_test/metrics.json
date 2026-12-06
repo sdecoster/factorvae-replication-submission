@@ -1,0 +1,13 @@
+{
+  "model_kind": "sfm",
+  "split": "test",
+  "checkpoint": "/content/drive/MyDrive/FactorVAE Colab runs/sfm_seed0/best.pt",
+  "checkpoint_sha256": "c0a455d4429180d31e584a12f1fbdf520732c8e101efdf56b41d747ac6a43aeb",
+  "training_limited_run": false,
+  "evaluation_limited_run": false,
+  "heldout_only": false,
+  "rank_ic": 0.013446975258370502,
+  "rank_icir": 0.2252525951569041,
+  "scored_days": 487,
+  "unscorable_days": 0
+}

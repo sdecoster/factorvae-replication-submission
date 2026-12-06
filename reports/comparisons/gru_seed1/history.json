@@ -1,0 +1,90 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.0014491119632669117,
+    "validation": {
+      "rank_ic": 0.022917490801365837,
+      "rank_icir": 0.17714788695603195,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 23.62448263168335
+  },
+  {
+    "epoch": 2,
+    "loss": 0.001040240341483833,
+    "validation": {
+      "rank_ic": -0.005910765511660833,
+      "rank_icir": -0.0889722886753509,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 45.82370448112488
+  },
+  {
+    "epoch": 3,
+    "loss": 0.001005618286476855,
+    "validation": {
+      "rank_ic": 0.03238453101046154,
+      "rank_icir": 0.24409672720886666,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 68.92480659484863
+  },
+  {
+    "epoch": 4,
+    "loss": 0.0009756001611495579,
+    "validation": {
+      "rank_ic": 0.015681046110726796,
+      "rank_icir": 0.20611970988389153,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 91.00631070137024
+  },
+  {
+    "epoch": 5,
+    "loss": 0.0009800645397905544,
+    "validation": {
+      "rank_ic": 0.027597748208883246,
+      "rank_icir": 0.367661398827958,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 114.0207269191742
+  },
+  {
+    "epoch": 6,
+    "loss": 0.0009577419992726216,
+    "validation": {
+      "rank_ic": 0.013851016434100742,
+      "rank_icir": 0.14218686963945495,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 136.02510356903076
+  },
+  {
+    "epoch": 7,
+    "loss": 0.0009430351040114928,
+    "validation": {
+      "rank_ic": -1.5728065143279208e-05,
+      "rank_icir": -0.00018212657950409075,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 159.15690112113953
+  },
+  {
+    "epoch": 8,
+    "loss": 0.0009379376966389228,
+    "validation": {
+      "rank_ic": 0.02013625505038541,
+      "rank_icir": 0.16022658687011737,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 181.12837266921997
+  }
+]

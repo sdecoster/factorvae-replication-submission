@@ -1,0 +1,13 @@
+{
+  "model_kind": "gru",
+  "split": "test",
+  "checkpoint": "/content/drive/MyDrive/FactorVAE Colab runs/gru_rank_seed3/best.pt",
+  "checkpoint_sha256": "6ff6cbab352e7b0fbd5053e88538333dee4ee64e186770cd6de1c89fa3c694e3",
+  "training_limited_run": false,
+  "evaluation_limited_run": false,
+  "heldout_only": false,
+  "rank_ic": 0.0658978240448127,
+  "rank_icir": 0.7547371104789419,
+  "scored_days": 487,
+  "unscorable_days": 0
+}

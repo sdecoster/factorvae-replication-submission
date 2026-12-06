@@ -1,0 +1,145 @@
+{
+  "seeds": [
+    42,
+    0,
+    1,
+    2,
+    3
+  ],
+  "manifest_sha256": "2e3178db8bd51dcfe0fb5b0b735beca13a4f15cdae9cbd2e18b8fe5359a8abbd",
+  "runs": [
+    {
+      "model": "gru",
+      "seed": 42,
+      "rank_ic": 0.015876188321877416,
+      "rank_icir": 0.2116698341963948,
+      "days": 487,
+      "epochs": 13,
+      "best_epoch": 8,
+      "train_seconds": 284.0532352924347,
+      "checkpoint_sha256": "51d6da42fbecccd527ba6bda04abe25e7bbe43c8736fc0994ff792f99113bf9b"
+    },
+    {
+      "model": "prior",
+      "seed": 42,
+      "rank_ic": 0.04977580925687988,
+      "rank_icir": 0.4634496334315191,
+      "days": 487,
+      "epochs": 13,
+      "best_epoch": 8,
+      "train_seconds": 487.0114722251892,
+      "checkpoint_sha256": "f4464fa7bb9da3e8b38d75800dd8ffc363e5a609c3e13e1a050350a620cf6d10"
+    },
+    {
+      "model": "gru",
+      "seed": 0,
+      "rank_ic": 0.04072404411554343,
+      "rank_icir": 0.3049876738801446,
+      "days": 487,
+      "epochs": 9,
+      "best_epoch": 4,
+      "train_seconds": 207.9602828025818,
+      "checkpoint_sha256": "92896a7fc53ae5f4b8f6e0aa669d2c078d38022fbcfbd3cf1169a3d4b082a601"
+    },
+    {
+      "model": "prior",
+      "seed": 0,
+      "rank_ic": 0.03857962268708885,
+      "rank_icir": 0.47227927374841544,
+      "days": 487,
+      "epochs": 10,
+      "best_epoch": 5,
+      "train_seconds": 393.2349326610565,
+      "checkpoint_sha256": "16f5f0ea721308b603c9cc1523cb7fe77977d5aa174aeaac13bf2808c00e10af"
+    },
+    {
+      "model": "gru",
+      "seed": 1,
+      "rank_ic": 0.037067290851207454,
+      "rank_icir": 0.2859731316501303,
+      "days": 487,
+      "epochs": 8,
+      "best_epoch": 3,
+      "train_seconds": 181.12837266921997,
+      "checkpoint_sha256": "02e8e322b7f9ee61b4e9a6b09fe89e8e8dfd8619f3f19c07784c1ef0fcabfe86"
+    },
+    {
+      "model": "prior",
+      "seed": 1,
+      "rank_ic": 0.037727168922284934,
+      "rank_icir": 0.44243640007553925,
+      "days": 487,
+      "epochs": 13,
+      "best_epoch": 8,
+      "train_seconds": 498.3689343929291,
+      "checkpoint_sha256": "88b3b4b5a52413c767b1b800b9a1443ced4c2e2bbdcb86d5609166e5aa3be1ac"
+    },
+    {
+      "model": "gru",
+      "seed": 2,
+      "rank_ic": 0.04120535884977195,
+      "rank_icir": 0.3063462080901546,
+      "days": 487,
+      "epochs": 7,
+      "best_epoch": 2,
+      "train_seconds": 156.02261185646057,
+      "checkpoint_sha256": "fa8b1507803513e7c856b5b256e0853e7ba36a1c91918f957ee66484cbd7427d"
+    },
+    {
+      "model": "prior",
+      "seed": 2,
+      "rank_ic": 0.053867800591659264,
+      "rank_icir": 0.5303450013515928,
+      "days": 487,
+      "epochs": 8,
+      "best_epoch": 3,
+      "train_seconds": 311.30994033813477,
+      "checkpoint_sha256": "22f4bc73385725c0d1d142e8ecf9c1a5669cd34908404cc6ab70e70e7bb03399"
+    },
+    {
+      "model": "gru",
+      "seed": 3,
+      "rank_ic": 0.042084060402059156,
+      "rank_icir": 0.32843772469321064,
+      "days": 487,
+      "epochs": 6,
+      "best_epoch": 1,
+      "train_seconds": 135.71820735931396,
+      "checkpoint_sha256": "2a33b8152dd51bd2f5fa03d2f57a1e1b32ebdfa64ac384b3612c234d5a910689"
+    },
+    {
+      "model": "prior",
+      "seed": 3,
+      "rank_ic": 0.04712814792570649,
+      "rank_icir": 0.3564282628922108,
+      "days": 487,
+      "epochs": 6,
+      "best_epoch": 1,
+      "train_seconds": 230.61042046546936,
+      "checkpoint_sha256": "f89be83074c9246648eec00bb0ecc004087d068dd392f9e5a246bd9260f2d2bc"
+    }
+  ],
+  "complete": true,
+  "aggregate": {
+    "gru": {
+      "rank_ic": {
+        "mean": 0.035391388508091884,
+        "sample_sd": 0.01107568294749363
+      },
+      "rank_icir": {
+        "mean": 0.28748291450200697,
+        "sample_sd": 0.04497065574728062
+      }
+    },
+    "prior": {
+      "rank_ic": {
+        "mean": 0.045415709876723886,
+        "sample_sd": 0.00705738085627937
+      },
+      "rank_icir": {
+        "mean": 0.4529877142998555,
+        "sample_sd": 0.06304923426554289
+      }
+    }
+  }
+}

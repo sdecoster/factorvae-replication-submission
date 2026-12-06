@@ -1,0 +1,14 @@
+{
+  "device": "Tesla T4",
+  "sfm_source_sha256": "46810d137e15673271ac465276ef14ca66d732570506a89c85fc36a2e7f19cb4",
+  "train_days_timed": 60,
+  "validation_days_timed": 20,
+  "largest_train_day_stocks": 3114,
+  "median_stocks_per_sample": 2186.0,
+  "train_mean_seconds_per_day": 0.04933826461668408,
+  "train_p95_seconds_per_day": 0.06534741155101073,
+  "validation_mean_seconds_per_day": 0.028879213799882564,
+  "estimated_full_epoch_seconds": 102.77480041137218,
+  "peak_allocated_gib": 0.8462061882019043,
+  "peak_reserved_gib": 1.025390625
+}

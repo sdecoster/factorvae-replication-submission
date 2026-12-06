@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "checkpoint": "runs/full_seed42/best.pt",
+  "checkpoint_sha256": "2007e167e418a9fc0d29e1918c20e84a19330621a8b5fa5b79cdfe3b2225aae3",
+  "training_limited_run": false,
+  "evaluation_limited_run": false,
+  "heldout_only": false,
+  "rank_ic": 0.0444066945472097,
+  "rank_icir": 0.5757574920588582,
+  "scored_days": 487,
+  "unscorable_days": 0
+}

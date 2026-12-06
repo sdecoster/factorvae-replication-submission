@@ -1,0 +1,68 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.0013662683680248577,
+    "validation": {
+      "rank_ic": 0.033296744204342706,
+      "rank_icir": 0.2533362172382354,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 22.75678825378418
+  },
+  {
+    "epoch": 2,
+    "loss": 0.0010462508886930485,
+    "validation": {
+      "rank_ic": 0.014498184882140178,
+      "rank_icir": 0.2083234742774487,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 45.845189332962036
+  },
+  {
+    "epoch": 3,
+    "loss": 0.001036480292504635,
+    "validation": {
+      "rank_ic": 0.025097455362257742,
+      "rank_icir": 0.33296604937388424,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 67.90236330032349
+  },
+  {
+    "epoch": 4,
+    "loss": 0.0010020236048178918,
+    "validation": {
+      "rank_ic": 0.00968636795098891,
+      "rank_icir": 0.09256260585483557,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 90.96525931358337
+  },
+  {
+    "epoch": 5,
+    "loss": 0.0009763495261565352,
+    "validation": {
+      "rank_ic": -0.0029846098199853644,
+      "rank_icir": -0.027976783034743057,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 112.88027215003967
+  },
+  {
+    "epoch": 6,
+    "loss": 0.0009693243301953247,
+    "validation": {
+      "rank_ic": 0.008194731308506242,
+      "rank_icir": 0.05783020606178399,
+      "scored_days": 241,
+      "unscorable_days": 0
+    },
+    "elapsed_seconds": 135.71820735931396
+  }
+]

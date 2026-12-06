@@ -1,0 +1,72 @@
+{
+  "seed": 42,
+  "epochs_completed": 16,
+  "best_epoch": 11,
+  "training_device_recorded": "mps",
+  "evaluation_device": "cpu",
+  "validation_at_selection": {
+    "rank_ic": 0.0474167362456949,
+    "rank_icir": 0.5232556446820571,
+    "scored_days": 241,
+    "unscorable_days": 0
+  },
+  "validation_reloaded_cpu": {
+    "split": "validation",
+    "checkpoint": "runs/full_seed42/best.pt",
+    "checkpoint_sha256": "2007e167e418a9fc0d29e1918c20e84a19330621a8b5fa5b79cdfe3b2225aae3",
+    "training_limited_run": false,
+    "evaluation_limited_run": false,
+    "heldout_only": false,
+    "rank_ic": 0.0474167143119552,
+    "rank_icir": 0.5232537281394376,
+    "scored_days": 241,
+    "unscorable_days": 0
+  },
+  "test": {
+    "split": "test",
+    "checkpoint": "runs/full_seed42/best.pt",
+    "checkpoint_sha256": "2007e167e418a9fc0d29e1918c20e84a19330621a8b5fa5b79cdfe3b2225aae3",
+    "training_limited_run": false,
+    "evaluation_limited_run": false,
+    "heldout_only": false,
+    "rank_ic": 0.0444066945472097,
+    "rank_icir": 0.5757574920588582,
+    "scored_days": 487,
+    "unscorable_days": 0
+  },
+  "test_by_year": {
+    "2019": {
+      "days": 244,
+      "rank_ic": 0.044357196317772206,
+      "rank_icir": 0.6279204538368547
+    },
+    "2020": {
+      "days": 243,
+      "rank_ic": 0.04445639647306459,
+      "rank_icir": 0.5347657010242581
+    }
+  },
+  "predicted_stock_days": 1799147,
+  "missing_label_stock_days_retained": 2230,
+  "unique_stocks_by_split": {
+    "train": 3473,
+    "validation": 3565,
+    "test": 4121
+  },
+  "independent_metric_check_passed": true,
+  "source_and_cache_hashes_verified": true,
+  "paper_table1": {
+    "seeds": 5,
+    "rank_ic_mean": 0.055,
+    "rank_ic_std": 0.004,
+    "rank_icir_mean": 0.568,
+    "rank_icir_std": 0.044
+  },
+  "remaining": [
+    "two additional seeds (three-seed partial replication)",
+    "matched baselines and prior-only ablation",
+    "held-out-stock experiments",
+    "portfolio backtesting",
+    "author settings and preprocessing fidelity"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "model_kind": "prior",
+  "split": "test",
+  "checkpoint": "/content/drive/MyDrive/FactorVAE Colab runs/prior_seed3/best.pt",
+  "checkpoint_sha256": "f89be83074c9246648eec00bb0ecc004087d068dd392f9e5a246bd9260f2d2bc",
+  "training_limited_run": false,
+  "evaluation_limited_run": false,
+  "heldout_only": false,
+  "rank_ic": 0.04712814792570649,
+  "rank_icir": 0.3564282628922108,
+  "scored_days": 487,
+  "unscorable_days": 0
+}

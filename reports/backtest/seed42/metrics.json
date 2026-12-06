@@ -1,0 +1,409 @@
+{
+  "signal": "prediction",
+  "predictions": "runs/full_seed42_test/predictions.parquet",
+  "data": {
+    "test_rows_csi300": 144470,
+    "forecast_days": 487,
+    "first_forecast_date": "2019-01-02",
+    "last_forecast_date": "2020-12-31"
+  },
+  "paper_table3": {
+    "FactorVAE": {
+      "annualized_return": 0.1532,
+      "information_ratio": 1.92,
+      "max_drawdown": -0.0447
+    },
+    "FactorVAE(TDrisk)": {
+      "annualized_return": 0.1632,
+      "information_ratio": 2.09,
+      "max_drawdown": -0.045
+    },
+    "CA": {
+      "annualized_return": 0.0362,
+      "information_ratio": 0.47,
+      "max_drawdown": -0.07
+    },
+    "Linear": {
+      "annualized_return": 0.0001,
+      "information_ratio": 0.02,
+      "max_drawdown": -0.0802
+    }
+  },
+  "variants": {
+    "TopK-Drop (prediction)": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 0.0
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": 0.00021148338493895226,
+          "std": 0.004956784567769931,
+          "annualized_return": 0.05033304561547064,
+          "information_ratio": 0.6582103204123626,
+          "max_drawdown": -0.08301428447339404,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": 0.00040667332371694976,
+          "std": 0.004958700634583635,
+          "annualized_return": 0.09678825104463404,
+          "information_ratio": 1.2652206565097752,
+          "max_drawdown": -0.06709005240748808,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0015220213576731566,
+          "std": 0.014712838018797966,
+          "annualized_return": 0.3622410831262113,
+          "information_ratio": 1.5959260790200887,
+          "max_drawdown": -0.17759239029226473,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379184708,
+          "std": 0.013455497100949287,
+          "annualized_return": 0.3119080364704132,
+          "information_ratio": 1.502582440256959,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.9893857436070181,
+          "cagr": 0.4274906818893094,
+          "annual_vol": 0.23355906286629405,
+          "sharpe": 1.6421943872638618,
+          "sortino": 2.1646627703733645,
+          "max_drawdown": -0.17347140893681146,
+          "calmar": 2.464329335360542,
+          "win_rate": 0.5379876796714579,
+          "avg_daily_turnover": 0.09804327147974247
+        },
+        "benchmark": {
+          "total_return": 0.8107190132141113,
+          "cagr": 0.3596465587615967,
+          "annual_vol": 0.21359939457517427,
+          "sharpe": 1.5461445753842809,
+          "sortino": 2.0497017434519074,
+          "max_drawdown": -0.16079473495483398,
+          "calmar": 2.236681187742986,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.12320328542094,
+      "total_cost": 0.09505750018488482
+    },
+    "TDrisk eta=0.02": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 0.02
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": 0.0001505834908809006,
+          "std": 0.0046943788069561225,
+          "annualized_return": 0.03583887082965434,
+          "information_ratio": 0.4948661042279651,
+          "max_drawdown": -0.07838742539667058,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": 0.00034468698963380126,
+          "std": 0.0046958821748353365,
+          "annualized_return": 0.0820355035328447,
+          "information_ratio": 1.1323903980902439,
+          "max_drawdown": -0.06251712684474628,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0014611214636151052,
+          "std": 0.014298902230951009,
+          "annualized_return": 0.347746908340395,
+          "information_ratio": 1.5764206034787704,
+          "max_drawdown": -0.1689991800749128,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379184708,
+          "std": 0.013455497100949287,
+          "annualized_return": 0.3119080364704132,
+          "information_ratio": 1.502582440256959,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.9370534166004341,
+          "cagr": 0.4079346918815392,
+          "annual_vol": 0.2269880359459382,
+          "sharpe": 1.6221234185166546,
+          "sortino": 2.154299495050478,
+          "max_drawdown": -0.16563783561611156,
+          "calmar": 2.4628110501696234,
+          "win_rate": 0.5359342915811088,
+          "avg_daily_turnover": 0.09750059507577054
+        },
+        "benchmark": {
+          "total_return": 0.8107190132141113,
+          "cagr": 0.3596465587615967,
+          "annual_vol": 0.21359939457517427,
+          "sharpe": 1.5461445753842809,
+          "sortino": 2.0497017434519074,
+          "max_drawdown": -0.16079473495483398,
+          "calmar": 2.236681187742986,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.12731006160164,
+      "total_cost": 0.09452840389266262
+    },
+    "TDrisk eta=0.1": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 0.1
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": 1.09722470173982e-05,
+          "std": 0.004344696181708014,
+          "annualized_return": 0.0026113947901407718,
+          "information_ratio": 0.038960510835271335,
+          "max_drawdown": -0.12246693694653225,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": 0.00020684024310989988,
+          "std": 0.0043464164632753075,
+          "annualized_return": 0.04922797786015617,
+          "information_ratio": 0.7341624720391073,
+          "max_drawdown": -0.10490380578216975,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0013215102197516027,
+          "std": 0.013488651120003685,
+          "annualized_return": 0.3145194323008814,
+          "information_ratio": 1.5114385073285854,
+          "max_drawdown": -0.18029451855141945,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379184708,
+          "std": 0.013455497100949287,
+          "annualized_return": 0.3119080364704132,
+          "information_ratio": 1.502582440256959,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.8198981813471247,
+          "cagr": 0.36320871882112016,
+          "annual_vol": 0.21412569831145564,
+          "sharpe": 1.5552573932205473,
+          "sortino": 2.0582005737780564,
+          "max_drawdown": -0.17410228686334295,
+          "calmar": 2.0861800575095915,
+          "win_rate": 0.5236139630390144,
+          "avg_daily_turnover": 0.09839327550940628
+        },
+        "benchmark": {
+          "total_return": 0.8107190132141113,
+          "cagr": 0.3596465587615967,
+          "annual_vol": 0.21359939457517427,
+          "sharpe": 1.5461445753842809,
+          "sortino": 2.0497017434519074,
+          "max_drawdown": -0.16079473495483398,
+          "calmar": 2.236681187742986,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.1129363449692,
+      "total_cost": 0.0953877140970483
+    },
+    "TDrisk eta=0.5": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 0.5
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": -0.0007076558692745819,
+          "std": 0.005402896177961115,
+          "annualized_return": -0.1684220968873505,
+          "information_ratio": -2.0206168457607125,
+          "max_drawdown": -0.3434702736845612,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": -0.0005098267619719633,
+          "std": 0.005403700974465514,
+          "annualized_return": -0.12133876934932726,
+          "information_ratio": -1.4555254347924154,
+          "max_drawdown": -0.24760246292716037,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0006028821034596226,
+          "std": 0.011307177766908826,
+          "annualized_return": 0.14348594062339018,
+          "information_ratio": 0.8225582272320902,
+          "max_drawdown": -0.22314197659960114,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379184708,
+          "std": 0.013455497100949287,
+          "annualized_return": 0.3119080364704132,
+          "information_ratio": 1.502582440256959,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.30000539400217585,
+          "cagr": 0.14541100890886693,
+          "annual_vol": 0.1794958824074365,
+          "sharpe": 0.8464054330058025,
+          "sortino": 1.1315584189872991,
+          "max_drawdown": -0.21165502353034915,
+          "calmar": 0.6870189352629114,
+          "win_rate": 0.5051334702258727,
+          "avg_daily_turnover": 0.09937386164778696
+        },
+        "benchmark": {
+          "total_return": 0.8107190132141113,
+          "cagr": 0.3596465587615967,
+          "annual_vol": 0.21359939457517427,
+          "sharpe": 1.5461445753842809,
+          "sortino": 2.0497017434519074,
+          "max_drawdown": -0.16079473495483398,
+          "calmar": 2.236681187742986,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.07186858316222,
+      "total_cost": 0.09634277525637526
+    },
+    "TDrisk eta=1": {
+      "config": {
+        "topk": 50,
+        "n_drop": 5,
+        "account": 100000000.0,
+        "open_cost": 0.0005,
+        "close_cost": 0.0015,
+        "min_cost": 5.0,
+        "limit_threshold": 0.095,
+        "trade_unit": 100,
+        "risk_degree": 0.95,
+        "risk_aversion": 1.0
+      },
+      "table3_qlib_convention": {
+        "excess_return_with_cost": {
+          "mean": -0.0009295496889051232,
+          "std": 0.0058563624756350135,
+          "annualized_return": -0.22123282595941932,
+          "information_ratio": -2.4486862306676813,
+          "max_drawdown": -0.4482816617801976,
+          "days": 487
+        },
+        "excess_return_without_cost": {
+          "mean": -0.0007328853748270833,
+          "std": 0.0058558643455306385,
+          "annualized_return": -0.1744267192088458,
+          "information_ratio": -1.9307832662560802,
+          "max_drawdown": -0.35298110705218794,
+          "days": 487
+        },
+        "return_with_cost": {
+          "mean": 0.0003809882838290812,
+          "std": 0.010898332849723573,
+          "annualized_return": 0.09067521155132133,
+          "information_ratio": 0.5393119348794483,
+          "max_drawdown": -0.264834365466879,
+          "days": 487
+        },
+        "benchmark": {
+          "mean": 0.0013105379184708,
+          "std": 0.013455497100949287,
+          "annualized_return": 0.3119080364704132,
+          "information_ratio": 1.502582440256959,
+          "max_drawdown": -0.17198342084884644,
+          "days": 487
+        }
+      },
+      "compounded_course_convention": {
+        "portfolio_with_cost": {
+          "total_return": 0.1695152280728578,
+          "cagr": 0.08440098025637743,
+          "annual_vol": 0.17300567055344665,
+          "sharpe": 0.5549474026937655,
+          "sortino": 0.7521063225680523,
+          "max_drawdown": -0.24301317770956343,
+          "calmar": 0.3473103024777078,
+          "win_rate": 0.4887063655030801,
+          "avg_daily_turnover": 0.09879276799140996
+        },
+        "benchmark": {
+          "total_return": 0.8107190132141113,
+          "cagr": 0.3596465587615967,
+          "annual_vol": 0.21359939457517427,
+          "sharpe": 1.5461445753842809,
+          "sortino": 2.0497017434519074,
+          "max_drawdown": -0.16079473495483398,
+          "calmar": 2.236681187742986,
+          "win_rate": 0.5462012320328542
+        }
+      },
+      "first_pnl_session": 2289,
+      "last_pnl_session": 2775,
+      "avg_holdings": 50.03901437371663,
+      "total_cost": 0.09577552095600543
+    }
+  }
+}
